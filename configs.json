@@ -1,0 +1,59 @@
+{
+  "paper_configuration": {
+    "description": "Single frozen hyperparameter configuration matching Table 1 across OpenNeuro sMRI+MEG and all ABIDE-I sites.",
+    "evaluation_protocol": {
+      "outer_cv_folds": 5,
+      "development_seeds": [0, 1, 2, 3, 4],
+      "confirmation_seeds": [10, 11, 12, 13, 14],
+      "all_10_seeds": [0, 1, 2, 3, 4, 10, 11, 12, 13, 14],
+      "abide_sites": ["KKI", "NYU", "OHSU", "Stanford", "UCLA_1", "UM_1", "Yale"],
+      "abide_paper_display_order": ["NYU", "KKI", "UM_1", "Stanford", "UCLA_1", "Yale", "OHSU"]
+    },
+    "architecture": {
+      "hidden_dim": 32,
+      "embed_dim": 32,
+      "n_granules": 3,
+      "dropout": 0.35,
+      "connectome_dropout": 0.40,
+      "lp_pooling_order": 2.0,
+      "spd_target_min_eig": 0.25,
+      "nw_normative_bandwidth": 1.5,
+      "nw_normative_blend": 0.35,
+      "meta_reliability_floor_auc": 0.70,
+      "meta_reliability_span": 0.15
+    },
+    "optimization": {
+      "optimizer": "AdamW",
+      "epochs": 65,
+      "base_lr": 0.002,
+      "weight_decay": 0.02,
+      "warmup_fraction": 0.10,
+      "swa_start_fraction": 0.70,
+      "grad_clip_norm": 2.0,
+      "label_smoothing": 0.05,
+      "aux_loss_weight": 0.15,
+      "lig_compactness_weight": 0.004,
+      "lig_balance_weight": 0.004,
+      "ridge_lambda": 0.20,
+      "structural_ridge_scale": 0.035
+    },
+    "datasets": {
+      "splits_path": "data/splits_10seeds.json",
+      "openneuro": {
+        "npz_path": "data/openneuro.npz",
+        "n_subjects": 74,
+        "n_rois": 16,
+        "structural_dim": 8,
+        "functional_dim": 36
+      },
+      "abide": {
+        "npz_path": "data/abide.npz",
+        "n_subjects": 256,
+        "n_sites": 7,
+        "n_rois": 128,
+        "structural_dim": 118,
+        "functional_dim": 44
+      }
+    }
+  }
+}

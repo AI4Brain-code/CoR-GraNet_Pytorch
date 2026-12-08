@@ -1,0 +1,48 @@
+Academic and Non-Commercial Research License
+
+Copyright (c) 2026, Lei Li
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted for non-commercial academic research and
+educational purposes only, provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice,
+   this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Any commercial use, including but not limited to use in commercial
+   products, paid services, or for-profit corporate research and development,
+   is strictly prohibited without prior written permission from the copyright
+   holder (llei34097@gmail.com).
+
+4. Any modification or derivative work based on this software must clearly
+   document the changes made and be reported in writing to the copyright
+   holder (llei34097@gmail.com) prior to public release or redistribution.
+
+5. Neither the name of the copyright holder nor the names of its contributors
+   may be used to endorse or promote products derived from this software
+   without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDER "AS IS" AND ANY EXPRESS OR
+IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO
+EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE,
+EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+NOTE ON BUNDLED DATASETS:
+This license governs the software source code in this repository only. The
+derived neuroimaging feature archives under data/ remain governed by their
+respective upstream dataset licenses, data-use agreements, and attribution
+requirements (including CC0 with requested CC BY-style attribution and DOI
+citation for OpenNeuro ds005234, and CC BY-NC-SA 3.0 / ABIDE-I non-commercial
+research terms for ABIDE-I derivatives). See data/README.md for full upstream
+provenance, authors, versions, DOIs, and license terms.
